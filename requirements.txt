@@ -1,0 +1,12 @@
+# Python 3.11
+# torch/torchvision from PyPI are the CPU build on Windows. For a CUDA build use:
+#   pip install torch==2.5.1 torchvision==0.20.1 --index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.46.3
+playwright==1.48.0
+opencv-python==4.10.0.84
+numpy==1.26.4
+Pillow==11.0.0
+tensorboard==2.18.0
+ollama==0.4.4

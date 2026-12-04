@@ -1,0 +1,33 @@
+﻿.\.venv\Scripts\python.exe : 2026-12-04 18:03:30,532 INFO device: cpu
+At line:1 char:503
++ ... ons.json) { .\.venv\Scripts\python.exe -u train.py --epochs 40 *> log ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-04 18:03:30,532 INFO device: cpu:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-04 18:03:31,631 INFO train=52 val=13  mean=[0.502 0.562 0.473] std=[0.335 0.283 0.305]
+2026-12-04 18:03:31,672 INFO PCBNet parameters: 2.83M
+2026-12-04 18:03:37,854 INFO epoch   1 | lr 1.00e-04 | train 1.4690 | val 1.4762 | f1 0.316 | mIoU 0.418 *
+2026-12-04 18:03:42,112 INFO epoch   2 | lr 4.00e-04 | train 1.4408 | val 1.4410 | f1 0.000 | mIoU 0.439 *
+C:\Users\ASUS\Documents\augle-assignment\.venv\Lib\site-packages\torch\optim\lr_scheduler.py:240: UserWarning: The 
+epoch parameter in `scheduler.step()` was not necessary and is being deprecated where possible. Please use 
+`scheduler.step()` to step the scheduler. During the deprecation, if epoch is different from None, the closed form is 
+used instead of the new chainable form, where available. Please open an issue if you are unable to replicate your use 
+case: https://github.com/pytorch/pytorch/issues/new/choose.
+  warnings.warn(EPOCH_DEPRECATION_WARNING, UserWarning)
+2026-12-04 18:03:46,454 INFO epoch   3 | lr 7.00e-04 | train 1.2611 | val 1.3625 | f1 0.667 | mIoU 0.487 *
+2026-12-04 18:03:50,796 INFO epoch   4 | lr 1.00e-03 | train 1.0697 | val 1.2246 | f1 0.731 | mIoU 0.565 *
+2026-12-04 18:03:55,074 INFO epoch   5 | lr 9.98e-04 | train 0.9925 | val 1.1053 | f1 0.778 | mIoU 0.629 *
+2026-12-04 18:03:59,474 INFO epoch   6 | lr 9.93e-04 | train 0.9479 | val 1.0401 | f1 0.778 | mIoU 0.657 *
+2026-12-04 18:04:03,788 INFO epoch   7 | lr 9.84e-04 | train 0.9027 | val 1.0266 | f1 0.764 | mIoU 0.654 *
+2026-12-04 18:04:08,138 INFO epoch   8 | lr 9.72e-04 | train 0.9035 | val 1.0016 | f1 0.737 | mIoU 0.663 *
+2026-12-04 18:04:12,489 INFO epoch   9 | lr 9.56e-04 | train 0.8874 | val 1.0075 | f1 0.793 | mIoU 0.655 
+2026-12-04 18:04:16,757 INFO epoch  10 | lr 9.37e-04 | train 0.8864 | val 1.0164 | f1 0.821 | mIoU 0.647 
+2026-12-04 18:04:21,083 INFO epoch  11 | lr 9.15e-04 | train 0.9272 | val 1.0036 | f1 0.769 | mIoU 0.654 
+2026-12-04 18:04:25,374 INFO epoch  12 | lr 8.90e-04 | train 0.9316 | val 1.0343 | f1 0.778 | mIoU 0.641 
+2026-12-04 18:04:29,760 INFO epoch  13 | lr 8.62e-04 | train 0.8251 | val 1.0131 | f1 0.786 | mIoU 0.656 
+2026-12-04 18:04:34,038 INFO epoch  14 | lr 8.32e-04 | train 0.8895 | val 1.0228 | f1 0.750 | mIoU 0.652 
+2026-12-04 18:04:38,355 INFO epoch  15 | lr 7.99e-04 | train 0.8006 | val 1.0391 | f1 0.737 | mIoU 0.648 
+2026-12-04 18:04:42,814 INFO epoch  16 | lr 7.65e-04 | train 0.8029 | val 1.0549 | f1 0.759 | mIoU 0.641 
+2026-12-04 18:04:42,814 INFO early stopping at epoch 16 (no improvement for 8 epochs)
+2026-12-04 18:04:42,815 INFO best val loss 1.0016; checkpoint at checkpoints\best.pt

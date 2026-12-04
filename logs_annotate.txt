@@ -1,0 +1,14 @@
+﻿.\.venv\Scripts\python.exe : 2026-12-04 17:57:25,221 INFO loading IDEA-Research/grounding-dino-tiny on cpu
+At line:1 char:302
++ ... tch {} } }; .\.venv\Scripts\python.exe -u collect_and_annotate.py --s ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (2026-12-04 17:5...ino-tiny on cpu:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+2026-12-04 17:58:28,025 INFO annotated 10 / 65 images (21 boxes so far)
+2026-12-04 17:59:20,761 INFO annotated 20 / 65 images (49 boxes so far)
+2026-12-04 18:00:09,790 INFO annotated 30 / 65 images (73 boxes so far)
+2026-12-04 18:01:03,027 INFO annotated 40 / 65 images (109 boxes so far)
+2026-12-04 18:01:51,550 INFO annotated 50 / 65 images (136 boxes so far)
+2026-12-04 18:02:55,470 INFO annotated 60 / 65 images (165 boxes so far)
+2026-12-04 18:03:26,422 INFO wrote data\annotations.json: 65 images, 173 annotations (schema valid)

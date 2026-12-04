@@ -218,7 +218,3 @@ from tools rather than the LLM. The fix is a larger model
 * A bug the validator caught during development: `area` was computed from
   the unrounded box while the rounded box was stored, so large boxes were off by
   more than 1 px². Area is now derived from the stored bbox.
-
-## Tools used
-
-Developed with Claude (Anthropic) as a coding assistant.
